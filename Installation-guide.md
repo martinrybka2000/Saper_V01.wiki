@@ -17,5 +17,5 @@ Step by step:
 [[images/x86.png]]
 5. Now you can compile it
 
-## Other compilation
+### Other compilation
 You can make your own compilation setup but you need to link the source code to the SFML library 
