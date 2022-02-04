@@ -1,9 +1,9 @@
 ## There are few options you can choose:
-* [Downloading the compiled .exe file](#downloading-the-compiled-.exe-file)
+* [Downloading the compiled .exe file](#precompiled)
 * [Adding the project to Visual Studio and compile it](#visual-studio)
-* Cooping the source code and compile it
+* [Cooping the source code and compile it](#other-compilation)
 
-### Downloading the compiled .exe file
+### Precompiled
 All you need to do is to download the Release.zip file, unzip it and launch the Saper_V01.exe file
 
 ### Visual Studio
@@ -12,7 +12,10 @@ All you need to do is to download the Release.zip file, unzip it and launch the 
 Step by step:
 1. Clone the git repository and open it with Visual studio
 2. Download the [2.5.0 version of SFML](https://www.sfml-dev.org/download/sfml/2.5.0/) ( I am not sure if it is going to work with the newest 2.5.1 version )
-3. If the .sln project is not properly configured follow the [installation guide](https://www.sfml-dev.org/tutorials/2.5/start-vc.php) on the SFML website 
-4. Make sure to change the konfiguration to **x86**
+3. Follow the [installation guide](https://www.sfml-dev.org/tutorials/2.5/start-vc.php) on the SFML website 
+4. Make sure to change the configuration to **x86**
+[[images/x86.png]]
+5. Now you can compile it
 
-
+## Other compilation
+You can make your own compilation setup but you need to link the source code to the SFML library 
