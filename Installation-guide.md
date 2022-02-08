@@ -11,7 +11,7 @@ All you need to do is to download the Release.zip file, unzip it and launch the 
 
 Step by step:
 1. Clone the git repository and open it with Visual studio
-2. Download the [2.5.0 version of SFML](https://www.sfml-dev.org/download/sfml/2.5.0/) ( I am not sure if it is going to work with the newest 2.5.1 version )
+2. Download the [2.5.0 32bit version of SFML](https://www.sfml-dev.org/download/sfml/2.5.0/) ( I am not sure if it is going to work with the newest 2.5.1 version )
 3. Follow the [installation guide](https://www.sfml-dev.org/tutorials/2.5/start-vc.php) on the SFML website 
 4. Make sure to change the configuration to **x86**
 [[images/x86.png]]
